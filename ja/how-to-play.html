@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yonmoku: 立体四目並べ 3Dの遊び方：ルールと76本のライン</title>
+<meta name="description" content="Yonmoku: 立体四目並べ 3Dの遊び方。ルール、4×4×4の盤にある76本のライン、五つの考え方、そしてこの遊びの小さな由来をまとめました。">
+<link rel="canonical" href="https://jjfisherdev.github.io/yonmoku-site/ja/how-to-play.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Yonmoku: 立体四目並べ 3D">
+<meta property="og:title" content="Yonmoku: 立体四目並べ 3Dの遊び方：ルールと76本のライン">
+<meta property="og:description" content="Yonmoku: 立体四目並べ 3Dの遊び方。ルール、4×4×4の盤にある76本のライン、五つの考え方、そしてこの遊びの小さな由来をまとめました。">
+<meta property="og:url" content="https://jjfisherdev.github.io/yonmoku-site/ja/how-to-play.html">
+<meta property="og:image" content="https://jjfisherdev.github.io/yonmoku-site/img/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Yonmoku: 立体四目並べ 3Dの盤。低い卓の上に十六本の木の棒が立ち、赤く光る四つの玉が勝ちの一列に並んでいる。">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #F7F2E8; color: #3B3632; font: 17px/1.6 Georgia, "Hiragino Mincho ProN", "Yu Mincho", "Times New Roman", serif; }
+main { max-width: 640px; margin: 0 auto; padding: 48px 20px 64px; }
+h1 { font-weight: normal; font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+h1 small { display: block; font-size: 15px; color: #7A716A; margin-top: 6px; }
+p { margin: 0 0 16px; }
+a { color: #B4472F; }
+nav { font-size: 15px; color: #7A716A; margin-bottom: 32px; }
+nav a { margin-right: 16px; }
+footer { margin-top: 48px; font-size: 14px; color: #7A716A; }
+
+.get { display: inline-block; background: #B4472F; color: #F7F2E8; text-decoration: none; padding: 12px 24px; border-radius: 999px; }
+.get:hover, .get:focus { background: #9C3C27; }
+h2 { font-weight: normal; font-size: 23px; line-height: 1.3; margin: 40px 0 12px; }
+ul, ol { margin: 0 0 16px; padding-left: 22px; }
+li { margin: 0 0 8px; }
+figure { margin: 0 0 16px; }
+figure img { display: block; width: 100%; max-width: 300px; height: auto; border-radius: 12px; }
+figcaption { font-size: 15px; color: #7A716A; margin-top: 6px; }
+</style>
+<link rel="alternate" hreflang="en" href="https://jjfisherdev.github.io/yonmoku-site/how-to-play.html">
+<link rel="alternate" hreflang="ja" href="https://jjfisherdev.github.io/yonmoku-site/ja/how-to-play.html">
+<link rel="alternate" hreflang="x-default" href="https://jjfisherdev.github.io/yonmoku-site/how-to-play.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://jjfisherdev.github.io/yonmoku-site/ja/how-to-play.html#page",
+  "url": "https://jjfisherdev.github.io/yonmoku-site/ja/how-to-play.html",
+  "name": "Yonmoku: 立体四目並べ 3Dの遊び方：ルールと76本のライン",
+  "description": "Yonmoku: 立体四目並べ 3Dの遊び方。ルール、4×4×4の盤にある76本のライン、五つの考え方、そしてこの遊びの小さな由来をまとめました。",
+  "inLanguage": "ja",
+  "about": {
+    "@id": "https://jjfisherdev.github.io/yonmoku-site/#app"
+  },
+  "primaryImageOfPage": "https://jjfisherdev.github.io/yonmoku-site/ja/img/01-win.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "James Shin",
+    "url": "https://apps.apple.com/us/developer/james-shin/id1879849473"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://jjfisherdev.github.io/#org",
+    "name": "JJ Fisher LLC",
+    "url": "https://jjfisherdev.github.io/"
+  }
+}
+</script>
+</head>
+<body>
+<main>
+<nav><a href="index.html">Yonmoku: 立体四目並べ 3D</a><a href="how-to-play.html">遊び方</a><a href="../support.html">サポート（英語）</a><a href="../privacy.html">プライバシーポリシー（英語）</a><a href="../how-to-play.html" lang="en" hreflang="en">English</a></nav>
+<h1>Yonmoku: 立体四目並べ 3Dの遊び方<small>ルール、76本のライン、五つの考え方</small></h1>
+<article>
+<p>Yonmoku: 立体四目並べ 3Dは、横だけでなく上にも広がる盤で遊ぶ四目並べです。16本の棒が4×4に並び、棒1本に玉が4つ入ります。盤は4×4×4の立方体で、マスは64個あります。このページでは、アプリに書かれているとおりのルール、76本のラインの数え方、そしてアプリの中でルールのそばに置かれている考え方と小さな由来をまとめます。</p>
+<h2>ルール</h2>
+<p>アプリの「ルール」には、三つの文で書かれています。</p>
+<ol>
+<li>交互に、好きな棒へ玉をひとつ落とします。玉は下から積み重なり、落ちた場所から動きません。</li>
+<li>自分の玉が一直線に四つ並べば勝ちです。盤の縦と横、棒の上下、そして斜め。斜めには、同じ段の中の斜め、棒の列を一段ずつ上がる斜め、立方体の角から角へ抜ける斜めがあります。</li>
+<li>四つ並ばないまま盤が埋まると引き分けです。負けた側が次の対局の先手になり、引き分けのあとは先手が入れ替わります。</li>
+</ol>
+<p>対局は1局だけでも、1番、3番、5番勝負でも遊べます。ふたりで1台のiPhoneやiPadを渡し合って玉をひとつずつ置くか、ひとりでAIと対局します。</p>
+<h2>76本のライン</h2>
+<p>勝ちになる列は、どれもマス4つ分の長さです。4×4×4の盤には、それが76本あります。向きで分けると、次のとおりです。</p>
+<ul>
+<li>32本は、ひとつの段の上をまっすぐ横切ります。縦に16本、横に16本です。</li>
+<li>16本は、棒をまっすぐ上ります。棒1本につき1本です。</li>
+<li>8本は、ひとつの段の中の斜めです。段ごとに2本あります。</li>
+<li>16本は、段を上がっていく斜めです。棒の列に沿って、一段ずつ高くなります。</li>
+<li>4本は、立方体の中心を通って、角から角へ抜けます。</li>
+</ul>
+<p>マスの価値は同じではありません。8つの角と、内側の8マスは、それぞれ7本の列に通じています。残りの48マスは4本です。重力があるので、数の意味は対局の中で変わります。マスは、その下のマスが埋まってからでないと使えません。列が生きるのは、そのマスに届くようになってからです。</p>
+<figure>
+<img src="img/01-win.jpg" width="600" height="1304" loading="lazy" decoding="async" alt="Yonmoku: 立体四目並べ 3Dの勝ちの場面。十六本の棒の上で、赤く光る四つの玉が立方体を斜めに貫いて並んでいる。">
+<figcaption>終わった対局。勝ちの一列の四つの玉が持ち上がり、光っています。</figcaption>
+</figure>
+<h2>玉の置き方</h2>
+<p>チュートリアルの画面はありません。最初の対局では、手番の表示に短いヒントが三つ出ます。そのあとは出ません。</p>
+<ul>
+<li>棒を長押し、または玉をドラッグ</li>
+<li>スライドで選び、指を離して落とす</li>
+<li>四つ並べば勝ち</li>
+</ul>
+<p>狙っているあいだ、玉の影が棒の上に浮かびます。指先に隠れない高さです。もうひとつ、うすい玉が、玉の止まるマスを正確に示します。バージョン1.3.1からは、この印が手前の棒や玉を透かして見えます。指をすべらせるときは、隣の棒にはっきり移るまで狙いは変わりません。指を離すときの小さな揺れで、棒が変わることもなくなりました。盤の外まで指をすべらせれば、何も置かれません。</p>
+<p>ドラッグで盤を回し、ピンチで拡大し、ダブルタップで元の向きへ戻ります。ふたりで遊ぶときは、手番が替わるたびにカメラが同じ向きへ戻ります。次の人は盤を新しく見ることになり、前の人が見ていた角度は残りません。勝負がついたあとも盤を回して、並んだ列をどの向きからでも見られます。</p>
+<h2>考え方</h2>
+<p>対局中に、アプリが手を教えることはありません。次の五つの考え方は、対局と対局のあいだに読むために、ルールのそばに置かれています。</p>
+<ul>
+<li>二つ同時に。ひとつの狙いは止められますが、二つ同時なら両方は止められません。</li>
+<li>強いマス。角の八マスと内側の八マスには七本のラインが通り、ほかのマスには四本です。</li>
+<li>穴。あるマスの真上に置かれると相手の四つが完成するなら、そのマスには置かないこと。あなたの玉が相手の足場になります。</li>
+<li>見落としやすいライン。段をまたいで上がる斜めと、立方体の中心を貫く四本です。</li>
+<li>強制の一手。三つ並びには必ず受けが要ります。受けさせ続けて、二つ目の狙いが生まれるまでつなげます。</li>
+</ul>
+<p>対局が終わると、勝負を決めた一手が示されます。「ふり返る」を使うと、対局を一手ずつ見直せます。考え方がどう働いたかを見るには、これがいちばん早い方法です。</p>
+<h2>ひとりで遊ぶ</h2>
+<p>向かいに誰もいないときは、AIが相手をします。考え、置く場所を示してから、同じように玉を落とします。強さの表示はありません。あなたが勝つと少し鋭く、負けると少しやさしくなるので、たいていの夜は接戦で終わります。</p>
+<p>毎日のパズルは、一日一問です。自分の玉3つ、4つ、または5つで必ず勝てる局面が出ます。月曜がいちばんやさしく、日曜はじっくり考える一問です。最初の一手は、見たままの手ではありません。まちがえるとAIが受けてから、局面が元に戻ります。時間制限も連続記録もありません。カレンダーから、過去5週間の問題を開けます。</p>
+<h2>小さな由来</h2>
+<p>名前は日本語の四目（よんもく）、つまり四目並べから取りました。</p>
+<p>4×4×4の盤の四目並べは、携帯電話より古い遊びです。1960年代に玩具メーカーが売り出し、はじめは重力なし、ほどなく棒に玉を通す形になりました。日本では立体四目並べと呼ばれます。</p>
+<p>重力なしでは先手必勝です。1980年にオーレン・パタシュニクがコンピュータで証明しました。このゲームのように重力がある形は、まだ誰も解いていません。</p>
+</article>
+<h2>遊んでみる</h2>
+<p><a class="get" href="https://apps.apple.com/jp/app/id6821935069">App StoreでYonmoku: 立体四目並べ 3Dを入手（無料）</a></p>
+<p><a href="index.html">ゲームの紹介と、よくある質問</a>・<a href="../support.html">サポート（英語）</a>・<a href="../privacy.html">プライバシーポリシー（英語）</a></p>
+<footer>制作：James Shin　発行：JJ Fisher LLC</footer>
+</main>
+</body>
+</html>
